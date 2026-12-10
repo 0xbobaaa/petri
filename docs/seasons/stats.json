@@ -1,13 +1,13 @@
 {
  "real": {
   "totals": {
-   "seasons": 75,
+   "seasons": 76,
    "complete": 31,
    "messages": 1490,
    "whispers": 733,
    "betrayals": 149,
    "votes": 895,
-   "calls": 12799,
+   "calls": 12999,
    "usd": 6.855229
   },
   "rows": [
@@ -7175,6 +7175,92 @@
       "Qwen"
      ],
      "picked": "Qwen",
+     "reason": "all_abstain"
+    }
+   ]
+  },
+  "2026-12-10-418767306": {
+   "winner": null,
+   "dry_run": false,
+   "complete": false,
+   "places": {
+    "Claude": null,
+    "GPT": null,
+    "Mistral": null,
+    "Grok": null,
+    "Qwen": null,
+    "Gemini": null,
+    "DeepSeek": null
+   },
+   "moments": [
+    {
+     "type": "coin",
+     "round": 1,
+     "seq": 116,
+     "between": [
+      "Claude",
+      "GPT",
+      "Mistral",
+      "Grok",
+      "Qwen",
+      "Gemini",
+      "DeepSeek"
+     ],
+     "picked": "Gemini",
+     "reason": "all_abstain"
+    },
+    {
+     "type": "coin",
+     "round": 2,
+     "seq": 216,
+     "between": [
+      "Claude",
+      "GPT",
+      "Mistral",
+      "Grok",
+      "Qwen",
+      "DeepSeek"
+     ],
+     "picked": "Grok",
+     "reason": "all_abstain"
+    },
+    {
+     "type": "coin",
+     "round": 3,
+     "seq": 300,
+     "between": [
+      "Claude",
+      "GPT",
+      "Mistral",
+      "Qwen",
+      "DeepSeek"
+     ],
+     "picked": "Mistral",
+     "reason": "all_abstain"
+    },
+    {
+     "type": "coin",
+     "round": 4,
+     "seq": 368,
+     "between": [
+      "Claude",
+      "GPT",
+      "Qwen",
+      "DeepSeek"
+     ],
+     "picked": "DeepSeek",
+     "reason": "all_abstain"
+    },
+    {
+     "type": "coin",
+     "round": 5,
+     "seq": 420,
+     "between": [
+      "Claude",
+      "GPT",
+      "Qwen"
+     ],
+     "picked": "GPT",
      "reason": "all_abstain"
     }
    ]
